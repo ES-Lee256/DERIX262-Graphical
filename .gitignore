@@ -1,0 +1,25 @@
+# Local executables and third-party runtime
+*.[Ee][Xx][Ee]
+[Rr][Ii][Xx][Ff][Ii][Ll][Tt][Rr].[Aa][Xx]
+*.[Rr][Ii][Xx]
+
+# Turbo C++ workspaces and local project files with absolute paths
+/DERIXCN/Compiled/
+/DERIXEN/Compiled/
+*.[Oo][Bb][Jj]
+*.[Dd][Ss][Kk]
+*.[Bb][Aa][Kk]
+*.~*
+
+# Visual Studio and Windows
+.vs/
+*.pdb
+*.ilk
+*.exe.manifest
+*.user
+Thumbs.db
+Desktop.ini
+
+# Local release notes and packaged x86 build
+/release.md
+/DERIX86.zip

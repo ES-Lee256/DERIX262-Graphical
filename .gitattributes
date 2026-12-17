@@ -1,0 +1,15 @@
+* text=auto
+*.md text eol=lf
+LICENSE text eol=lf
+*.cpp text eol=crlf
+*.cmd text eol=crlf
+*.LST text eol=crlf
+*.DEF text eol=crlf
+/DERIXEN/*.c text eol=crlf
+/DERIXEN/*.TXT text eol=crlf
+# Keep legacy CP936 source and documentation byte-for-byte.
+/DERIXCN/*.C -text
+/DERIXCN/*.TXT -text
+*.ax binary
+*.exe binary
+*.EXE binary
