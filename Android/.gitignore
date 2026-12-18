@@ -1,0 +1,9 @@
+/build/
+/Android4/native-libs/
+*.apk
+*.idsig
+*.jks
+*.keystore
+*.p12
+*.lineage
+local.properties

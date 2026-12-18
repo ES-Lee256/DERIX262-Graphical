@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.18)
+project(derix C)
+add_library(derix SHARED player.c opl3.c)
+target_compile_features(derix PRIVATE c_std_11)
+target_compile_options(derix PRIVATE -O3 -fvisibility=hidden)
+target_link_options(derix PRIVATE -Wl,-z,max-page-size=16384)

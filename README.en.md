@@ -1,12 +1,26 @@
 [简体中文](README.md) · **English**
 
-# DERIX262 for Windows
+# DERIX262 Graphical
 
-Play RIX music on Windows, build playlists, drag the playhead to revisit a passage, or mute individual FM channels to hear how the percussion and melody fit together.
+Play RIX music on Windows and Android, build playlists, drag the playhead to revisit a passage, or mute individual FM channels to hear how the percussion and melody fit together.
 
-Esric Lee ported [PalMusicFan/DERIX262](https://github.com/PalMusicFan/DERIX262) to modern Windows and Windows 3.1.
+Esric Lee ported [PalMusicFan/DERIX262](https://github.com/PalMusicFan/DERIX262) to modern Windows, Windows 3.1 and Android.
 
 ## Releases · Choose a build
+
+### Android 1.0
+
+| APK | Minimum OS | CPU |
+| --- | --- | --- |
+| DERIX-1.0-Android12.apk | Android 12 | ARM64 |
+| DERIX-1.0-Android7.apk | Android 7.0 | ARMv7, ARM64, x86, x86_64 |
+| DERIX-1.0-Android4.apk | Android 4.0 | ARMv7, x86 (32-bit) |
+
+Install one build. All three share an application ID. Use the overflow menu to switch languages. Select a folder to scan its subfolders and restore it on launch. Android 4 uses a built-in file browser and in-app seeking.
+
+[Android sources and build instructions](Android/README.md)
+
+### Windows
 
 **For Windows 10 or 11, download `DERIX86.zip`.** The other two builds run inside Windows 3.1, on hardware or in an emulator.
 
@@ -16,7 +30,7 @@ Esric Lee ported [PalMusicFan/DERIX262](https://github.com/PalMusicFan/DERIX262)
 | `DERIXCN.EXE` | Simplified Chinese Windows 3.1 (Win16) | Simplified Chinese | OPL3 / YMF262 hardware or emulation |
 | `derixen.EXE` | Windows 3.1 (Win16) | English | OPL3 / YMF262 hardware or emulation |
 
-Choose one file under **Assets** on the [Releases page](https://github.com/ES-Lee256/DERIX262-For-Windows/releases). Automatic **Source code** archives exclude the executables and decoder. Supply your own RIX tracks for all builds.
+Choose one file under **Assets** on the [Releases page](https://github.com/ES-Lee256/DERIX262-Graphical/releases). Automatic **Source code** archives exclude the executables and decoder. Supply your own RIX tracks for all builds.
 
 ## Getting started
 
@@ -63,7 +77,7 @@ PAL\MUSIC10.RIX
 D:\MUSIC\MUSIC11.RIX
 ```
 
-The x86 build exports UTF-8 and can also read GBK. Use ASCII DOS 8.3 paths to share lists with Win16, which supports up to 512 tracks. All three builds accept individual RIX files up to 32,767 bytes.
+The x86 build exports UTF-8 and can also read GBK. Use ASCII DOS 8.3 paths to share lists with Win16, which supports up to 512 tracks. All builds accept individual RIX files up to 32,767 bytes.
 
 ## Source and builds
 

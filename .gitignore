@@ -23,3 +23,6 @@ Desktop.ini
 # Local release notes and packaged x86 build
 /release.md
 /DERIX86.zip
+
+# Local Android release packages
+/DERIX-1.0-Android*.apk

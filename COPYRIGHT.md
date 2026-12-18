@@ -2,7 +2,7 @@
 
 # 版权与第三方声明 / Copyright and third-party notices
 
-## DERIX262 for Windows
+## DERIX262 Graphical
 
 **Windows 移植与修改 / Windows port and modifications**  
 Copyright © 2026 Esric Lee · 2026-12-17
@@ -38,3 +38,10 @@ When distributing modified versions, preserve the notices and identify modificat
 使用说明参考[仙剑奇侠传英雄网《仙剑奇侠传 DOS》RIX 原音](https://www.palhero.net/?p=373)。上表来自本地测试文件，校验值仅供比对。该页面未明确说明滤镜的再分发条件。播放器的 GPL 声明不授予滤镜或音乐的额外权利。发行包 `DERIX86.zip` 含上述第三方滤镜。源码归档不含该滤镜，两个 Win16 版本也不依赖它。所有版本均不附带音乐。
 
 Usage information comes from [Palhero.net's DOS RIX music page](https://www.palhero.net/?p=373). The metadata and checksum identify the local file tested. The page does not specify redistribution terms for the filter. The player license grants no additional rights to the filter or music. The x86 release archive `DERIX86.zip` includes the filter. Source archives exclude it, and neither Win16 build requires it. No music is bundled.
+
+## Android 1.0
+
+Android 移植与修改 / Android port and modifications © 2026 Esric Lee · 2026-12-18 · GPL-3.0-or-later
+
+三个 Android 版本使用 Nuked OPL3 模拟 FM 合成。各工程在 jni 目录保留原始声明及许可文件。
+All Android builds use Nuked OPL3 by Nuke.YKT (2013–2020), licensed under LGPL-2.1-or-later. See [Android sources](Android/) for the implementation and notices.

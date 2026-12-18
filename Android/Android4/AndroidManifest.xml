@@ -1,0 +1,14 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="net.esriclee.derix" android:versionCode="2" android:versionName="1.0">
+ <uses-sdk android:minSdkVersion="14" android:targetSdkVersion="14"/>
+ <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/><uses-permission android:name="android.permission.WAKE_LOCK"/>
+ <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/><uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/><application android:name=".Player" android:label="DERIX" android:theme="@android:style/Theme.Holo.NoActionBar" android:icon="@drawable/icon">
+ <activity android:name=".Main" android:exported="true" android:launchMode="singleTop" android:configChanges="orientation|screenSize|smallestScreenSize|keyboardHidden|uiMode">
+ <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+ </activity>
+ <service android:name=".PlaybackService" android:exported="false"/>
+ <receiver android:name=".PlaybackService$Keys" android:exported="false"><intent-filter><action android:name="android.intent.action.MEDIA_BUTTON"/></intent-filter></receiver></application></manifest>
+
+
+
+
+

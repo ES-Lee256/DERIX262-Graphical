@@ -1,12 +1,26 @@
 **简体中文** · [English](README.en.md)
 
-# DERIX262 for Windows
+# DERIX262 Graphical
 
-在 Windows 上播放 RIX 格式的 FM 音乐。你可以把曲目排成列表，拖动进度条重听一段旋律，也可以单独静音某个声道，听清鼓点或伴奏。
+在 Windows 和 Android 上播放 RIX 格式的 FM 音乐。你可以把曲目排成列表，拖动进度条重听一段旋律，也可以单独静音某个声道，听清鼓点或伴奏。
 
-本项目由 Esric Lee 从 [PalMusicFan/DERIX262](https://github.com/PalMusicFan/DERIX262) 移植，提供现代 Windows 和 Windows 3.1 两种播放方式。
+本项目由 Esric Lee 从 [PalMusicFan/DERIX262](https://github.com/PalMusicFan/DERIX262) 移植，支持现代 Windows、Windows 3.1 和 Android。
 
 ## Releases · 选哪个版本？
+
+### Android
+
+| 安装包 | 最低系统 | 处理器 |
+| --- | --- | --- |
+| DERIX-1.0-Android12.apk | Android 12 | ARM64 |
+| DERIX-1.0-Android7.apk | Android 7.0 | ARMv7、ARM64、x86、x86_64 |
+| DERIX-1.0-Android4.apk | Android 4.0 | ARMv7、x86（32 位） |
+
+按设备选一个安装，三个版本共用应用 ID。首次启动默认为英文，在右上角菜单切换中文。选择文件夹后会扫描子目录，下次打开会恢复目录。Android 4 版使用内置文件浏览器，请在应用内拖动进度条。
+
+[Android 源码与构建说明](Android/README.md)
+
+### Windows
 
 **在 Windows 10 或 11 上，下载 `DERIX86.zip`。** 只有在 Windows 3.1 真机或模拟环境中才需要另外两个版本。
 
@@ -16,7 +30,7 @@
 | `DERIXCN.EXE` | 简体中文 Windows 3.1（Win16） | 简体中文 | OPL3 / YMF262 硬件或仿真 |
 | `derixen.EXE` | Windows 3.1（Win16） | 英文 | OPL3 / YMF262 硬件或仿真 |
 
-请在 [Releases](https://github.com/ES-Lee256/DERIX262-For-Windows/releases) 的 **Assets** 中选择上表中的一个文件。自动生成的 **Source code** 压缩包用于编译，不含程序或解码器。所有版本均需自备 RIX 乐曲。
+请在 [Releases](https://github.com/ES-Lee256/DERIX262-Graphical/releases) 的 **Assets** 中选择上表中的一个文件。自动生成的 **Source code** 压缩包用于编译，不含程序或解码器。所有版本均需自备 RIX 乐曲。
 
 ## 开始播放
 
@@ -63,7 +77,7 @@ PAL\MUSIC10.RIX
 D:\MUSIC\MUSIC11.RIX
 ```
 
-x86 版导出 UTF-8，导入也兼容 GBK。与 Win16 共享列表时，建议用 ASCII 短文件名和 DOS 8.3 路径。Win16 列表上限 512 首。三个版本均支持最长 32,767 字节的单个 RIX 文件。
+x86 版导出 UTF-8，导入也兼容 GBK。与 Win16 共享列表时，建议用 ASCII 短文件名和 DOS 8.3 路径。Win16 列表上限 512 首。所有版本均支持最长 32,767 字节的单个 RIX 文件。
 
 ## 源码与构建
 

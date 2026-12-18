@@ -1,0 +1,32 @@
+plugins {
+    id 'com.android.application' version '8.5.2'
+}
+android {
+    namespace 'net.esriclee.derix'
+    compileSdk 31
+    defaultConfig {
+        applicationId 'net.esriclee.derix'
+        minSdk 14
+        targetSdk 14
+        versionCode 2
+        versionName '1.0'
+        ndk { abiFilters 'armeabi-v7a', 'x86' }
+    }
+    sourceSets {
+        main {
+            manifest.srcFile 'AndroidManifest.xml'
+            java.srcDirs = ['src']
+            res.srcDirs = ['res']
+        }
+    }
+    sourceSets.main.jniLibs.srcDirs = ['native-libs']
+    packaging { jniLibs { useLegacyPackaging = true } }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+
+
+
